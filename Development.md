@@ -1,16 +1,16 @@
-#Developmnent
+# Developmnent
 Download the zip from latest relase
 
-#Dependencies
+# Dependencies
 nmp i
 
-#Launch
+# Launch
 npm start
 
-#Build
+# Build
 npm run dist
 
-#Location of the codes
+# Location of the codes
 Css style in css/style.css
 Window management main.js
 Main js file code Images.js
